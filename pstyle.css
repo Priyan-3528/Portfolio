@@ -1,0 +1,240 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(255, 255, 255);
+    z-index: 3;
+}
+.navlogo{
+    display: flex;
+}
+.logo{
+    margin: 15px 10px 15px 50px;
+    height: 50px;
+    border-radius: 25px;
+}
+.name{
+    margin: 30px 0px 30px 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: medium;
+}
+.tags{
+    display: flex;
+    list-style: none;
+    margin: 10px 70px;
+}
+.tag{
+    padding: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.tag a{
+    text-decoration: none;
+    color: black;
+}
+.tag a:hover{
+ color: rgb(83, 72, 245);
+}
+.intro{
+    height: 80vh;
+}
+.main{
+    display: block;
+    background-color: rgba(252, 252, 252, 0);
+    top: 5%;
+    left: 25%;
+    width: 100vh;
+    margin-left: auto;
+    margin-right: auto;
+    position: absolute;
+
+}
+.avatar{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+.mainname{
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 50px;
+    letter-spacing: 3px;
+    font-size: 2rem;
+    color: rgb(0, 0, 0);
+}
+.mainname2{
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 50px;
+    letter-spacing: 3px;
+    font-size: 2rem;
+    color: white;
+}
+.about2{
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: large;
+    color: white;
+}
+.back{
+    height: 275px;
+}
+.about{
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: large;
+    color: rgb(0, 0, 0);
+}
+.projects{
+    text-align: center;
+    margin-top: 3rem;
+}
+.button{
+    text-decoration: none;
+    color: aliceblue;
+    background-color: rgb(0, 0, 0);
+    padding: 20px;
+    border-radius: 5px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: medium;
+    transition: 0.3s;
+}
+.button:hover{
+    padding: 15px;
+}
+.sec-2{
+    height: 100vh;
+    background-image: linear-gradient(to bottom right,rgb(194, 33, 219),blue);
+}
+.aboutme{
+    width: 100vh;
+    position: relative;
+    margin-top: 5%;
+    left: 25%;
+}
+
+.sec-3{
+    display: flex;
+    margin-top: 50px;
+    justify-content: center;
+} 
+.article{
+    display: block;
+    width: 60vh;
+}
+.heading{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: larger;
+    font-weight:bold;
+    margin: 20px;
+    color: white;
+}
+.para{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(255, 255, 255);
+    padding: 10px;
+}
+.skill{
+    display: flex;
+    width: 60vh;
+    flex-wrap: wrap;
+
+
+}
+.skill{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 300;
+    padding: 10px 15px;
+    color: aliceblue;
+    margin: 10px;
+    border-radius: 5px;
+}
+
+.tagskill{
+    list-style: none;
+    background-color: rgb(255, 247, 247);
+    color: black;
+    margin: 5px;
+    padding: 15px;
+    border-radius: 5px;
+}
+.project{
+    background-color: white;
+    height: 100vh;
+}
+.projectbox{
+    margin-top: 10vh;
+    display: flex;
+    justify-content: center;
+}
+.project1{
+    width: 25%;
+}
+.projectimg{
+    height: 180px;
+    margin: 20px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+.projectname{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: larger;
+    text-align: center;
+}
+.aboutproject{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.contact{
+    height: 100vh;
+    background-image: url(img/background3.svg);
+}
+.contact-form{
+    display: flex;
+    justify-content: center;
+}
+.message{
+    background-color: rgb(174, 172, 172);
+    width: 75vh;
+    height: 70vh;
+    border-radius: 5px 0px 0px 5px;
+}
+.interact{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: start;
+    font-size: 50px;
+    margin-top: 15vh;
+    margin-left: 10px;
+}
+.form{
+    background-color: rgb(174, 172, 172);
+    width: 75vh;
+    height: 70vh;
+    border-radius: 0px 5px 5px 0px;
+}
+.label{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 10px;
+    font-size: medium;
+    margin-top: 20px;
+}
+.input{
+    margin-left: 10px;
+    width: 35rem;
+    height: 2rem;
+    border-style: none;
+    border-radius: 5px;
+}
+.inputarea{
+    margin-left: 10px;
+    width: 35rem;
+    border-style: none;
+    border-radius: 5px; 
+    margin-bottom: 50px;
+}
+.form a{
+    margin-left: 215px;
+
+}
