@@ -3,31 +3,1598 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Profile</title>
+    <title>ZROKK Café & Lounge | Social Gaming, Pool & Hangout</title>
+    <meta name="description" content="ZROKK Café & Lounge - Youth-friendly cozy social gaming café & hangout. Play PS5, PS4, 8-Ball Pool, Board Games, enjoy gourmet bites, artisan shakes and chill vibes.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <!-- Font Awesome for crisp icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
-    <div class="first">
-        <div class="profile">
-            <img src="img/photo.jpeg" alt="profile" class="dp">
-            <h1 class="name">Priyanshu choudhary</h1>
-            <div class="tags">
-                <a href="www.linkedin.com/in/priyanshu-choudhary-6a9231262"><img src="img/linkedin.png" alt="linkedin" class="tag"></a>
-                <a href="https://www.instagram.com/priyan_04/"><img src="img/instagram.png" alt="instagram" class="tag"></a>
-                <a href="https://wa.me/7014219703"><img src="img/whatsapp.png" alt="whatsapp" class="tag"></a>
-                <a href="https://github.com/Priyan-04"><img src="img/github.png" alt="github" class="tag"></a>
+
+    <!-- Ambient Glow Blobs -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="ambient-glow glow-3"></div>
+
+    <!-- Top Announcement Bar -->
+    <aside class="announcement-bar" aria-label="Announcement">
+        <div class="container marquee-content">
+            <span><i class="fa-solid fa-gamepad"></i> <strong>EA SPORTS FC 26 ON PS5</strong> &bull; Experience Next-Gen Football!</span>
+            <span class="dot">&bull;</span>
+            <span><i class="fa-solid fa-fire"></i> Two Dedicated PS5 Stations &bull; 4K 120Hz Displays</span>
+            <span class="dot">&bull;</span>
+            <span><i class="fa-solid fa-circle-dot"></i> Tournament 8-Ball Pool Table &bull; Available for Hourly Booking</span>
+            <span class="dot">&bull;</span>
+            <span><i class="fa-solid fa-dice"></i> 11+ Tabletop & Indoor Board Games with Cozy Beanbags</span>
+        </div>
+    </aside>
+
+    <!-- Navigation Header -->
+    <header class="site-header" id="header">
+        <div class="container header-container">
+            <a href="#hero" class="brand-logo">
+                <div class="logo-badge">
+                    <span class="logo-z">Z</span>
+                </div>
+                <div class="logo-text">
+                    <span class="brand-name">ZROKK</span>
+                    <span class="brand-tag">CAFÉ &bull; LOUNGE</span>
+                </div>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#zones" class="nav-item">Gaming Zones</a>
+                <a href="#games" class="nav-item">Games Roster</a>
+                <a href="#pricing" class="nav-item">Rates & Passes</a>
+                <a href="#menu" class="nav-item">Café Menu</a>
+                <a href="#events" class="nav-item">Tournaments</a>
+                <a href="#ambience" class="nav-item">Ambience</a>
+                <a href="#contact" class="nav-item">Visit Us</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="btn btn-outline quick-status-pill" id="statusPill" title="Current Status">
+                    <span class="status-indicator live"></span>
+                    <span class="status-text">Open: 11 AM - 11 PM</span>
+                </button>
+                <a href="#booking" class="btn btn-primary glow-btn">
+                    <i class="fa-solid fa-calendar-check"></i> Book a Slot
+                </a>
+                <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
             </div>
         </div>
-        <div class="about">
-            <div class="content">
-                <h2 class="heading">About me...</h2>
-            <p class="para">Detail-oriented and motivated computer science student with a passion for software development and problem-solving. Eager to apply theoretical knowledge in a practical, real-world environment. Quick learner, excellent communicator, and a dedicated team player with a strong work ethic.</p>
-            </div>
-            <div class="links">
-                <a href="https://drive.google.com/file/d/1cfvlXh-aaX8T5tcZtSyXY5bxDnaGriP0/view?usp=drive_link" class="link">Resume</a>
-                <a href="portfolio.html" class="link">Portfolio</a>
-            </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer">
+        <div class="drawer-header">
+            <span class="brand-name">ZROKK</span>
+            <button class="close-drawer" id="closeDrawerBtn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="drawer-links">
+            <a href="#zones" class="drawer-item">Gaming Zones</a>
+            <a href="#games" class="drawer-item">Games Roster</a>
+            <a href="#pricing" class="drawer-item">Rates & Passes</a>
+            <a href="#menu" class="drawer-item">Café Menu</a>
+            <a href="#events" class="drawer-item">Tournaments</a>
+            <a href="#ambience" class="drawer-item">Ambience</a>
+            <a href="#contact" class="drawer-item">Visit Us</a>
+            <a href="#booking" class="btn btn-primary btn-block">Book a Slot Now</a>
         </div>
     </div>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="badge-pill">
+                    <span class="pulse-dot"></span> The Ultimate Youth Hangout in Town
+                </div>
+                <h1 class="hero-title">
+                    PLAY &bull; EAT &bull; CHILL &bull; <span class="gradient-text">CONNECT</span>
+                </h1>
+                <p class="hero-description">
+                    Step into ZROKK — the cozy social lounge built for gamers, foodies, and squads. Featuring <strong>Two Next-Gen PS5 Stations</strong>, <strong>PS4 Booths</strong>, precision <strong>8-Ball Pool</strong>, and a complete collection of <strong>indoor board games</strong> with artisan café bites.
+                </p>
+
+                <div class="hero-cta-group">
+                    <a href="#booking" class="btn btn-primary btn-lg glow-btn">
+                        <i class="fa-solid fa-gamepad"></i> Reserve Your Slot
+                    </a>
+                    <a href="#games" class="btn btn-glass btn-lg">
+                        <i class="fa-solid fa-list-check"></i> View Games Roster
+                    </a>
+                    <a href="https://wa.me/917014219703?text=Hey%20ZROKK!%20I%20want%20to%20inquire%20about%20slots%20and%20rates" target="_blank" class="btn btn-whatsapp-icon" title="Chat on WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">2x PS5</span>
+                        <span class="stat-label">4K 120Hz VIP Stations</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number">Pro Slate</span>
+                        <span class="stat-label">8-Ball Pool Table</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number">11+</span>
+                        <span class="stat-label">Indoor & Board Games</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Cozy Hangout Vibe</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-card-stack">
+                    <div class="visual-card main-card">
+                        <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=1000&q=80" alt="ZROKK Gaming Arena" class="hero-img">
+                        <div class="card-overlay">
+                            <span class="zone-badge"><i class="fa-solid fa-trophy"></i> Next-Gen Arena</span>
+                            <h3>PlayStation 5 & PS4 Pro Lounge</h3>
+                            <p>EA Sports FC 26 &bull; Tekken 8 &bull; Mortal Kombat 1 &bull; WWE 2K25 &bull; GTA V</p>
+                        </div>
+                    </div>
+
+                    <!-- Floating Mini Badges -->
+                    <div class="floating-pill pill-top-right">
+                        <i class="fa-solid fa-circle-dot text-pool"></i> 8-Ball Tournament Pool
+                    </div>
+                    <div class="floating-pill pill-bottom-left">
+                        <i class="fa-solid fa-burger text-cafe"></i> Loaded Shakes & Smash Burgers
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HIGHLIGHTS / FEATURE STRIP -->
+    <section class="features-bar">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon icon-game"><i class="fa-brands fa-playstation"></i></div>
+                    <div class="feature-text">
+                        <h4>2x PS5 Stations & PS4</h4>
+                        <p>EA FC 26, Tekken 8, MK1, WWE 2K25 with 4K HDR displays</p>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon icon-pool"><i class="fa-solid fa-circle-notch"></i></div>
+                    <div class="feature-text">
+                        <h4>8-Ball Pool Table</h4>
+                        <p>Championship standard slate bed with balanced cues & spectator lounge</p>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon icon-board"><i class="fa-solid fa-dice"></i></div>
+                    <div class="feature-text">
+                        <h4>11+ Indoor Games</h4>
+                        <p>Carrom, Chess, UNO, Jenga, Ludo, Monopoly, Sequence & more</p>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon icon-cafe"><i class="fa-solid fa-mug-hot"></i></div>
+                    <div class="feature-text">
+                        <h4>Artisan Food & Brews</h4>
+                        <p>Sizzling smash burgers, loaded fries, boba & iced coffees</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GAMING & ENTERTAINMENT ZONES OVERVIEW -->
+    <section class="section-padding zones-section" id="zones">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="section-tag">ZROKK ARENA</div>
+                <h2 class="section-title">Explore Our Gaming & Hangout Zones</h2>
+                <p class="section-subtitle">Whether you're battling your friends on our two PS5 setups, sinking 8-balls, or strategizing over Carrom and Chess, we've got your spot ready.</p>
+            </div>
+
+            <div class="zones-grid">
+                <!-- Zone 1: Two PS5 Stations -->
+                <div class="zone-card">
+                    <div class="zone-media">
+                        <img src="https://images.unsplash.com/photo-1606813907291-d86efa9b94db?auto=format&fit=crop&w=800&q=80" alt="PlayStation 5 Gaming Setup" loading="lazy">
+                        <div class="zone-status-chip">2x PS5 Stations</div>
+                    </div>
+                    <div class="zone-details">
+                        <div class="zone-meta">
+                            <span class="meta-tag"><i class="fa-solid fa-tv"></i> 4K 120Hz HDR</span>
+                            <span class="meta-tag"><i class="fa-solid fa-gamepad"></i> 2-4 DualSense Pads</span>
+                        </div>
+                        <h3 class="zone-name">Dual PS5 VIP Stations</h3>
+                        <p class="zone-desc">Equipped with two dedicated PlayStation 5 consoles, plush ergonomic couches, ultra-fast 120Hz displays, and haptic DualSense wireless controllers.</p>
+                        <div class="game-library">
+                            <span class="game-tag">EA Sports FC 26</span>
+                            <span class="game-tag">Mortal Kombat 1</span>
+                            <span class="game-tag">Tekken 8</span>
+                            <span class="game-tag">WWE 2K25</span>
+                            <span class="game-tag">Gran Turismo 7</span>
+                            <span class="game-tag">It Takes Two</span>
+                            <span class="game-tag">Overcooked!</span>
+                            <span class="game-tag">Crash Team Racing</span>
+                        </div>
+                        <div class="zone-footer">
+                            <div class="zone-pricing">From <strong>₹149</strong> / hr</div>
+                            <button class="btn btn-sm btn-outline select-zone-btn" data-zone="PS5 Station 1 (₹149/hr)">Book PS5</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Zone 2: PS4 Squad Station -->
+                <div class="zone-card">
+                    <div class="zone-media">
+                        <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=80" alt="PlayStation 4 Console Station" loading="lazy">
+                        <div class="zone-status-chip ps4-chip">PS4 Station</div>
+                    </div>
+                    <div class="zone-details">
+                        <div class="zone-meta">
+                            <span class="meta-tag"><i class="fa-solid fa-users"></i> Up to 4 Players</span>
+                            <span class="meta-tag"><i class="fa-solid fa-bolt"></i> Low Latency</span>
+                        </div>
+                        <h3 class="zone-name">PS4 Pro Gaming Booths</h3>
+                        <p class="zone-desc">Budget-friendly squad gaming! Perfect for open-world exploration, retro fighter matches, local multiplayer co-op, and racing showdowns.</p>
+                        <div class="game-library">
+                            <span class="game-tag">GTA V</span>
+                            <span class="game-tag">FIFA 23</span>
+                            <span class="game-tag">Mortal Kombat 11</span>
+                            <span class="game-tag">WWE 2K24</span>
+                            <span class="game-tag">Tekken 7</span>
+                            <span class="game-tag">Crash Team Racing</span>
+                            <span class="game-tag">Minecraft</span>
+                            <span class="game-tag">Red Dead Redemption 2</span>
+                        </div>
+                        <div class="zone-footer">
+                            <div class="zone-pricing">From <strong>₹99</strong> / hr</div>
+                            <button class="btn btn-sm btn-outline select-zone-btn" data-zone="PS4 Pro Booth (₹99/hr)">Book PS4</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Zone 3: 8-Ball Pool Table -->
+                <div class="zone-card">
+                    <div class="zone-media">
+                        <img src="https://images.unsplash.com/photo-1549488344-cbb6c34cf08b?auto=format&fit=crop&w=800&q=80" alt="8 Ball Pool Table" loading="lazy">
+                        <div class="zone-status-chip pool-chip">Billiards</div>
+                    </div>
+                    <div class="zone-details">
+                        <div class="zone-meta">
+                            <span class="meta-tag"><i class="fa-solid fa-circle-dot"></i> Tournament Slate</span>
+                            <span class="meta-tag"><i class="fa-solid fa-wine-glass"></i> Drinks Friendly</span>
+                        </div>
+                        <h3 class="zone-name">The 8-Ball Pool Lounge</h3>
+                        <p class="zone-desc">Championship grade English slate pool table, smooth worsted cloth, precision balanced cues, and cozy perimeter lounge seating.</p>
+                        <div class="game-library">
+                            <span class="game-tag">8-Ball Pool</span>
+                            <span class="game-tag">9-Ball Rotation</span>
+                            <span class="game-tag">Trick Shots</span>
+                            <span class="game-tag">Singles & Doubles</span>
+                        </div>
+                        <div class="zone-footer">
+                            <div class="zone-pricing">From <strong>₹199</strong> / hr</div>
+                            <button class="btn btn-sm btn-outline select-zone-btn" data-zone="8-Ball Pool Table (₹199/hr)">Book Pool</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Zone 4: Board Games & Social Lounge -->
+                <div class="zone-card">
+                    <div class="zone-media">
+                        <img src="https://images.unsplash.com/photo-1610890716171-6b1bb98ffd09?auto=format&fit=crop&w=800&q=80" alt="Board Games and Social Hangout" loading="lazy">
+                        <div class="zone-status-chip board-chip">Indoor & Board Games</div>
+                    </div>
+                    <div class="zone-details">
+                        <div class="zone-meta">
+                            <span class="meta-tag"><i class="fa-solid fa-puzzle-piece"></i> 11+ Games</span>
+                            <span class="meta-tag"><i class="fa-solid fa-heart"></i> Squad Favorite</span>
+                        </div>
+                        <h3 class="zone-name">Tabletop & Cozy Hangout Hub</h3>
+                        <p class="zone-desc">Relaxed lounge tables, beanbags, warm ambient neon, and an authentic collection of Carrom, Staunton Chess, UNO, Jenga, Monopoly, and party classics.</p>
+                        <div class="game-library">
+                            <span class="game-tag">Carrom Board</span>
+                            <span class="game-tag">Staunton Chess</span>
+                            <span class="game-tag">UNO Decks</span>
+                            <span class="game-tag">Jenga Tower</span>
+                            <span class="game-tag">Ludo</span>
+                            <span class="game-tag">Monopoly</span>
+                            <span class="game-tag">Sequence</span>
+                        </div>
+                        <div class="zone-footer">
+                            <div class="zone-pricing">From <strong>₹79</strong> / person</div>
+                            <button class="btn btn-sm btn-outline select-zone-btn" data-zone="Indoor Games & Tabletop Lounge (₹79/person)">Book Table</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMPLETE GAMES ROSTER & COLLECTION (NEW INTERACTIVE CATALOG) -->
+    <section class="section-padding games-catalog-section" id="games">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="section-tag">COMPLETE GAME CATALOGUE</div>
+                <h2 class="section-title">PS5, PS4 & Indoor Games Collection</h2>
+                <p class="section-subtitle">Explore all available titles for our two PS5 stations, PS4 booth, and indoor tabletop lounge. Click any title to reserve your slot.</p>
+            </div>
+
+            <!-- Games Filter Tabs -->
+            <div class="games-nav-tabs" id="gamesCatalogTabs">
+                <button class="game-tab-btn active" data-category="all">
+                    <i class="fa-solid fa-layer-group"></i> All Titles
+                </button>
+                <button class="game-tab-btn" data-category="ps5">
+                    <i class="fa-brands fa-playstation"></i> PS5 Stations (2 Stations)
+                </button>
+                <button class="game-tab-btn" data-category="ps4">
+                    <i class="fa-brands fa-playstation"></i> PS4 Station
+                </button>
+                <button class="game-tab-btn" data-category="indoor">
+                    <i class="fa-solid fa-chess"></i> Indoor & Board Games (11 Items)
+                </button>
+            </div>
+
+            <!-- PS5 Games Section -->
+            <div class="games-group" data-group="ps5">
+                <div class="group-header">
+                    <div class="group-title-wrap">
+                        <span class="group-chip ps5-chip"><i class="fa-brands fa-playstation"></i> PS5 VIP Arena</span>
+                        <h3>Recommended for our Two PS5 Stations</h3>
+                    </div>
+                    <span class="group-note">Available across Station 1 & Station 2 with DualSense Haptic Pads</span>
+                </div>
+
+                <div class="games-grid">
+                    <!-- PS5 Game 1: EA Sports FC 26 -->
+                    <div class="game-card" data-category="ps5">
+                        <div class="game-thumb">
+                            <img src="https://images.openai.com/static-rsc-4/ds4dWCC_PArO3RSE6HKkD8D1dzAKx9nbo8MCztb0WpdYcxv2qzebJBpOchv3_vZv12MtwPiMbXbY7i-IBsAGGFW0_uFXXqT91zGPBxz_HzsGPfj-mDnSVyYivyPoiekX7rRkHh-A6OTJbsr2cvLD_IBq8ubywauY9kL2zWeTCLo?purpose=inline" alt="EA Sports FC 26 on PS5" loading="lazy">
+                            <span class="game-badge must-have">Must Have</span>
+                        </div>
+                        <div class="game-info">
+                            <div class="game-meta-row">
+                                <span class="platform-tag">PS5</span>
+                                <span class="players-tag"><i class="fa-solid fa-users"></i> 1-4 Players</span>
+                            </div>
+                            <h4 class="game-title">EA Sports FC 26</h4>
+                            <span class="game-subtag">Football Multiplayer</span>
+                            <p class="game-summary">The pinnacle of virtual football. Next-gen hyper-motion animation, updated squads, tactical depth, and intense 1v1 and 2v2 friend rivalries.</p>
+                            <button class="btn btn-sm btn-outline select-game-btn" data-game="EA Sports FC 26 (PS5)" data-zone="PS5 Station 1 (₹149/hr)">
+                                <i class="fa-solid fa-gamepad"></i> Select for Booking
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- PS5 Game 2: Mortal Kombat 1 -->
+                    <div class="game-card" data-category="ps5">
+                        <div class="game-thumb">
+                            <img src="https://images.openai.com/static-rsc-4/LGw3zGi3KFh-V0xmbV-O-ohcUbRJtqPXzuJktDX8LUBFWKR9JQE6Ic-uDoyzxaW6grvHOLKAgNGyfOenDflcrVE5iCUD-huMR69rJiPVrq7IUDXYEuoxw88hPjlQpZCRsjePasL-3lWb0yJSZGvtb0yUPpNDe2p3iJNAoGxISKw?purpose=inline" alt="Mortal Kombat 1 on PS5" loading="lazy">
+                            <span class="game-badge competitive">Competition</span>
+                        </div>
+                        <div class="game-info">
+                            <div class="game-meta-row">
+                                <span class="platform-tag">PS5</span>
+                                <span class="players-tag"><i class="fa-solid fa-users"></i> 1-2 Players</span>
+                            </div>
+                            <h4 class="game-title">Mortal Kombat 1</h4>
+                            <span class="game-subtag">Fighting Competition</span>
+                            <p class="game-summary">Brutal competitive 1v1 fighting in a reborn universe. Kameo fighter assist system, cinematic fatalities, and ultra-crisp 60FPS fluid combo mechanics.</p>
+                            <button class="btn btn-sm btn-outline select-game-btn" data-game="Mortal Kombat 1 (PS5)" data-zone="PS5 Station 1 (₹149/hr)">
+                                <i class="fa-solid fa-gamepad"></i> Select for Booking
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- PS5 Game 3: Tekken 8 -->
+                    <div class="game-card" data-category="ps5">
+                        <div class="game-thumb">
+                            <img src="https://images.openai.com/static-rsc-4/CNiWAsOzSAhvl2AqbjD9_MaUsjV8zzqbXPGhbk6I2_vgnLSyKrEeUpvSVZB7dRyKOUPPJ_sSXbypbd4i40Ztig6G-m_SBq38om_EQqq6Y7yUtjxfhcpm1SYRbqqlk-aCO2pZEMIqtBWlTCw4j6ajgKwNM3cua_gjVKGjWd59y2Q?purpose=inline" alt="Tekken 8 on PS5" loading="lazy">
+                            <span class="game-badge fighter">Fighter</span>
+                        </div>
+                        <div class="game-info">
+                            <div class="game-meta-row">
+                                <span class="platform-tag">PS5</span>
+                                <span class="players-tag"><i class="fa-solid fa-users"></i> 1-2 Players</span>
+                            </div>
+                            <h4 class="game-title">Tekken 8</h4>
+                            <span class="game-subtag">Fighting Game</span>
+                            <p class="game-summary">The ultimate martial arts showdown. Powered by Unreal Engine 5 with the aggressive new Heat System, destructible stages, and iconic fighter rosters.</p>
+                            <button class="btn btn-sm btn-outline select-game-btn" data-game="Tekken 8 (PS5)" data-zone="PS5 Station 1 (₹149/hr)">
+                                <i class="fa-solid fa-gamepad"></i> Select for Booking
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- PS5 Game 4: WWE 2K25 -->
+                    <div class="game-card" data-category="ps5">
+                        <div class="game-thumb">
+                            <img src="https://images.openai.com/static-rsc-4/sbNjjLQ5XvOFdg36g-m4IRfReOyAJNk7dCQLcoM4hXXYqmNf7zsYumjPSTzhZjE5VoaHFzbXdCKuPaNViG9waDFD8wjvKPuRjL3FUo7MgfhG1wpItsYLPFVVi7s9wD7JSnmZh0C4uwJVe_ZEcNKduESLMU9ygzhrcxEPWVL7u0g?purpose=inline" alt="WWE 2K25 on PS5" loading="lazy">
+                            <span class="game-badge wrestling">Wrestling</span>
+                        </div>
+                        <div class="game-info">
+                            <div class="game-meta-row">
+                                <span class="platform-tag">PS5</span>
+                                <span class="players-tag"><i class="fa-solid fa-users"></i> 1-4 Players</span>
+                            </div>
+                            <h4 class="game-title">WWE 2K25</h4>
+                            <span class="game-subtag">Wrestling Battles</span>
+                            <p class="game-summary">Step inside the ring! Royal Rumbles, TLC ladder matches, Hell in a Cell, and 4-player multiplayer couch brawls with top WWE Superstars.</p>
+                            <button class="btn btn-sm btn-outline select-game-btn" data-game="WWE 2K25 (PS5)" data-zone="PS5 Station 2 (₹149/hr)">
+                                <i class="fa-solid fa-gamepad"></i> Select for Booking
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- PS5 Game 5: Gran Turismo 7 -->
+                    <div class="game-card" data-category="ps5">
+                        <div class="game-thumb">
+                            <img src="https://images.openai.com/static-rsc-4/3MlCaTVANw-Z3-wlSVdNjvuGgJgW2KDuqYRzc2PTKLGVgvS7R002TehWrWDjewO6F6NLTBLJSHADs7sSdLvkm_UHcDx5jkQA5aRg_hl2CmjPPn9ogl-1o54hyiVeUQY9uaHZ88lFWM7ntJcZEAhw7XLMaomOAEksnyBl3Pc1e9w?purpose=inline" alt="Gran Turismo 7 on PS5" loading="lazy">
+                            <span class="game-badge racing">Racing Sim</span>
+                        </div>
+                        <div class="game-info">
+                            <div class="game-meta-row">
+                                <span class="platform-tag">PS5</span>
+                                <span class="players-tag"><i class="fa-solid fa-users"></i> 1-2 Players</span>
+                            </div>
+                            <h4 class="game-title">Gran Turismo 7</h4>
+                            <span class="game-subtag">Racing</span>
+                            <p class="game-summary">The real driving simulator. 400+ precision-tuned supercars, legendary tracks, haptic feedback on DualSense triggers, and split-screen head-to-head racing.</p>
+                            <button class="btn btn-sm btn-outline select-game-btn" data-game="Gran Turismo 7 (PS5)" data-zone="PS5 Station 2 (₹149/hr)">
+                                <i class="fa-solid fa-gamepad"></i> Select for Booking
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- PS5 Game 6: It Takes Two -->
+                    <div class="game-card" data-category="ps5">
+                        <div class="game-thumb">
+                            <img src="https://images.openai.com/static-rsc-4/562T1HzdOnndxUfNpgKU_ORA-FkR2uQMrk922l7VQ0QaUC3NsbQRE7itbSXScgsvtWqoHIlmf61JxDXT1HnUulp51LinNMhmdILBR0zRajJOL6UcdhhD7xzk8EdtAuviNeevPZvCgC0Q0t3G58q7xixdjRUdS1c4OhRhP-HrkqY?purpose=inline" alt="It Takes Two on PS5" loading="lazy">
+                            <span class="game-badge coop">2P Co-Op</span>
+                        </div>
+                        <div class="game-info">
+                            <div class="game-meta-row">
+                                <span class="platform-tag">PS5</span>
+                                <span class="players-tag"><i class="fa-solid fa-users"></i> 2 Players Pure Co-Op</span>
+                            </div>
+                            <h4 class="game-title">It Takes Two</h4>
+                            <span class="game-subtag">2-Player Co-Op</span>
+                            <p class="game-summary">Awarded Game of the Year. Designed purely for two people to collaborate through constantly evolving platforming challenges, mini-games, and heartwarming fun.</p>
+                            <button class="btn btn-sm btn-outline select-game-btn" data-game="It Takes Two (PS5)" data-zone="PS5 Station 2 (₹149/hr)">
+                                <i class="fa-solid fa-gamepad"></i> Select for Booking
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- PS5 Game 7: Overcooked! All You Can Eat -->
+                    <div class="game-card" data-category="ps5">
+                        <div class="game-thumb">
+                            <img src="https://images.openai.com/static-rsc-4/gC369ZbeV2pJGW1ojUPydHum7EV6rgVyfU5h6qAuHyI59bm45M5UG3IF0lYO2JBriSyCmJshz0__jowbSV3AWVZjBePnvfVocl5GAAdnYegg0CZgR9-k6THuVwBi9MeW3Z-KfsguxqLLkNkkMXkCM53o8DYjMAI6gqTbvP4WBRM?purpose=inline" alt="Overcooked on PS5" loading="lazy">
+                            <span class="game-badge party">Group Fun</span>
+                        </div>
+                        <div class="game-info">
+                            <div class="game-meta-row">
+                                <span class="platform-tag">PS5</span>
+                                <span class="players-tag"><i class="fa-solid fa-users"></i> 2-4 Players</span>
+                            </div>
+                            <h4 class="game-title">Overcooked! All You Can Eat</h4>
+                            <span class="game-subtag">Group Fun</span>
+                            <p class="game-summary">Chaotic cooperative cooking madness! Chop, fry, plate, and serve while navigating shifting kitchens, hot lava, and hilarious squad communication mishaps.</p>
+                            <button class="btn btn-sm btn-outline select-game-btn" data-game="Overcooked! (PS5)" data-zone="PS5 Station 1 (₹149/hr)">
+                                <i class="fa-solid fa-gamepad"></i> Select for Booking
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- PS5 Game 8: Crash Team Racing Nitro-Fueled -->
+                    <div class="game-card" data-category="ps5">
+                        <div class="game-thumb">
+                            <img src="https://images.openai.com/static-rsc-4/x7ug7MwoMzBKiqOytAB-BJxPRiGyDnEX4BdIL7zcPO4oStNGS-WVPN8EVJmuAwhF54aWXUXJJ9v4P0wW6MnrVRbnQep2X2TjjWrovQ6-xK5oi-050n21JZDNm95TOnt6Cfm8VmlIDgoPL9AIdeQzoqtgLRVR9GZoreinlyOH1R8?purpose=inline" alt="Crash Team Racing on PS5" loading="lazy">
+                            <span class="game-badge kart">Multiplayer Racing</span>
+                        </div>
+                        <div class="game-info">
+                            <div class="game-meta-row">
+                                <span class="platform-tag">PS5</span>
+                                <span class="players-tag"><i class="fa-solid fa-users"></i> 1-4 Players</span>
+                            </div>
+                            <h4 class="game-title">Crash Team Racing</h4>
+                            <span class="game-subtag">Multiplayer Racing</span>
+                            <p class="game-summary">High-octane kart racing with explosive power-ups, power-sliding turbo boosts, battle arenas, and 4-player local split-screen mayhem.</p>
+                            <button class="btn btn-sm btn-outline select-game-btn" data-game="Crash Team Racing (PS5)" data-zone="PS5 Station 2 (₹149/hr)">
+                                <i class="fa-solid fa-gamepad"></i> Select for Booking
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PS4 Games Section -->
+            <div class="games-group" data-group="ps4">
+                <div class="group-header">
+                    <div class="group-title-wrap">
+                        <span class="group-chip ps4-chip"><i class="fa-brands fa-playstation"></i> PS4 Station</span>
+                        <h3>PS4 Pro Gaming Booth Titles</h3>
+                    </div>
+                    <span class="group-note">Classic blockbusters, open-world adventures, and multiplayer favourites at ₹99/hr</span>
+                </div>
+
+                <div class="games-grid">
+                    <!-- PS4 Game 1: GTA V -->
+                    <div class="game-card" data-category="ps4">
+                        <div class="game-thumb">
+                            <img src="https://images.openai.com/static-rsc-4/cnKaMlC_muDARen-B07a9OdKJ030MnlV1VbZCCaWe80ToxdsDMMYAa2aKHdgLkXpwRbAVt8JbH8VshIfHOEB_S1vPPBaD_pcswOZvz_3K92IKv6ZSUNGnsLqZxN7kRN-M82K6GEzvCuHPVk5bFbsRmHfWdfdeqPruXbPUK0BAcM?purpose=inline" alt="GTA V on PS4" loading="lazy">
+                            <span class="game-badge openworld">Open World</span>
+                        </div>
+                        <div class="game-info">
+                            <div class="game-meta-row">
+                                <span class="platform-tag ps4-tag">PS4</span>
+                                <span class="players-tag"><i class="fa-solid fa-user"></i> Single / Sandbox</span>
+                            </div>
+                            <h4 class="game-title">Grand Theft Auto V</h4>
+                            <span class="game-subtag">Action-Adventure Sandbox</span>
+                            <p class="game-summary">Roam Los Santos, pull off epic heists, drive supercars, and experience the most iconic open-world playground in gaming history.</p>
+                            <button class="btn btn-sm btn-outline select-game-btn" data-game="GTA V (PS4)" data-zone="PS4 Pro Booth (₹99/hr)">
+                                <i class="fa-solid fa-gamepad"></i> Select for Booking
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- PS4 Game 2: FIFA 23 -->
+                    <div class="game-card" data-category="ps4">
+                        <div class="game-thumb">
+                            <img src="https://images.openai.com/static-rsc-4/hdLQaOqlZNG3EPZUj8x67tZebzK8NHk5JQLVoMFhRWkVo1C346XNxZZmTClVcnTJt6nXUiPwR9rsXCE3Viopw0qKLQjkzl2NcaRaK7xMx_R-4K3w2ElzW3QGsmDYXKPH6LxPpCOxtbdmjyHKVpk0LJHJU3OayaxaINh0lXUpuRY?purpose=inline" alt="FIFA 23 on PS4" loading="lazy">
+                            <span class="game-badge sports">Football</span>
+                        </div>
+                        <div class="game-info">
+                            <div class="game-meta-row">
+                                <span class="platform-tag ps4-tag">PS4</span>
+                                <span class="players-tag"><i class="fa-solid fa-users"></i> 1-4 Players</span>
+                            </div>
+                            <h4 class="game-title">FIFA 23</h4>
+                            <span class="game-subtag">Football Multiplayer</span>
+                            <p class="game-summary">World Cup tournament mode, HyperMotion realism, and timeless local multiplayer matches for college squads and competitive leagues.</p>
+                            <button class="btn btn-sm btn-outline select-game-btn" data-game="FIFA 23 (PS4)" data-zone="PS4 Pro Booth (₹99/hr)">
+                                <i class="fa-solid fa-gamepad"></i> Select for Booking
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- PS4 Game 3: Mortal Kombat 11 -->
+                    <div class="game-card" data-category="ps4">
+                        <div class="game-thumb">
+                            <img src="https://images.openai.com/static-rsc-4/u04rjwBgiUZujYCRi0Yh2PcvVg1qJGFGm-KnS4rudgmX4C59AciNnXZu3iXuTjI5J1AbOW3QuRo9F2swHgx5lkH6i6IgXjElp9XD0DX8TCdi2uDvi1wBQSYSVccqR_YyQ3Cono7dkvrTug5ZjqMc4VGp6IKQKKlfi4Q_5e5vq0c?purpose=inline" alt="Mortal Kombat 11 on PS4" loading="lazy">
+                            <span class="game-badge fighter">Brutal Fighter</span>
+                        </div>
+                        <div class="game-info">
+                            <div class="game-meta-row">
+                                <span class="platform-tag ps4-tag">PS4</span>
+                                <span class="players-tag"><i class="fa-solid fa-users"></i> 1-2 Players</span>
+                            </div>
+                            <h4 class="game-title">Mortal Kombat 11</h4>
+                            <span class="game-subtag">Fighting Competition</span>
+                            <p class="game-summary">Deep custom character variations, legendary fatal blows, Krushing blows, and blood-pumping local vs battles between friends.</p>
+                            <button class="btn btn-sm btn-outline select-game-btn" data-game="Mortal Kombat 11 (PS4)" data-zone="PS4 Pro Booth (₹99/hr)">
+                                <i class="fa-solid fa-gamepad"></i> Select for Booking
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- PS4 Game 4: WWE 2K24 -->
+                    <div class="game-card" data-category="ps4">
+                        <div class="game-thumb">
+                            <img src="https://images.openai.com/static-rsc-4/yEPD7TYrOIe8Od1SOoXow1nTCNSOgy75a_xzv1elwTqbokKUGs6_0C-hbTb2wnFqpbQ7eYMfNtrIq3UGsCIV3tnsPQDhUTanBTzB5Ae315pAW_IPVsCWG6SaNx0uJpT_a3GBOsOtS0tC2j7UcsK3OmSXAcv3GReVxoYqldH0cIE?purpose=inline" alt="WWE 2K24 on PS4" loading="lazy">
+                            <span class="game-badge wrestling">Wrestling</span>
+                        </div>
+                        <div class="game-info">
+                            <div class="game-meta-row">
+                                <span class="platform-tag ps4-tag">PS4</span>
+                                <span class="players-tag"><i class="fa-solid fa-users"></i> 1-4 Players</span>
+                            </div>
+                            <h4 class="game-title">WWE 2K24</h4>
+                            <span class="game-subtag">Wrestling Battles</span>
+                            <p class="game-summary">Celebrating 40 Years of WrestleMania. Play as The Rock, Roman Reigns, Cody Rhodes, John Cena, and brawl in chaotic 4-player ladder matches.</p>
+                            <button class="btn btn-sm btn-outline select-game-btn" data-game="WWE 2K24 (PS4)" data-zone="PS4 Pro Booth (₹99/hr)">
+                                <i class="fa-solid fa-gamepad"></i> Select for Booking
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- PS4 Game 5: Tekken 7 -->
+                    <div class="game-card" data-category="ps4">
+                        <div class="game-thumb">
+                            <img src="https://images.openai.com/static-rsc-4/PNSm0Dx05i74QgGsIK8Nrx93ywQK0fKgw9e9-9KVI8tVivNwtm6CO1royAQBhcuSGmtcHaG7EZL6gTONlfMjCnOQZkOqDoyeqv9Fu0b4Llt6M35I0lFDmpkGaUuP1IJHMhzFGXahjk5mwbdFT8OvmN83qb-RQzsZWxuwlrbbnnQ?purpose=inline" alt="Tekken 7 on PS4" loading="lazy">
+                            <span class="game-badge fighter">Classic Fighter</span>
+                        </div>
+                        <div class="game-info">
+                            <div class="game-meta-row">
+                                <span class="platform-tag ps4-tag">PS4</span>
+                                <span class="players-tag"><i class="fa-solid fa-users"></i> 1-2 Players</span>
+                            </div>
+                            <h4 class="game-title">Tekken 7</h4>
+                            <span class="game-subtag">Fighting Game</span>
+                            <p class="game-summary">The epic climax of the Mishima clan feud. Dramatic slow-motion camera finishes, Rage Arts, and fast-paced 3D arcade combat.</p>
+                            <button class="btn btn-sm btn-outline select-game-btn" data-game="Tekken 7 (PS4)" data-zone="PS4 Pro Booth (₹99/hr)">
+                                <i class="fa-solid fa-gamepad"></i> Select for Booking
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- PS4 Game 6: Crash Team Racing Nitro-Fueled -->
+                    <div class="game-card" data-category="ps4">
+                        <div class="game-thumb">
+                            <img src="https://images.openai.com/static-rsc-4/jkWDjhC46_eL3DPp5i-JfPCtYNsRyz66hsZaMLE6oSYM4kTpIVNtHU3whpPGvF5JXEPOm_Psi5j1Qu9uUbYqGkxhyyEezlnH3Pn_-Rt86BGi474qlh1wiiicagsQcm2PtBDWYUbWfHHC8iGl-vfOZ691p1CHj6H4x0jlxE4CJxE?purpose=inline" alt="Crash Team Racing on PS4" loading="lazy">
+                            <span class="game-badge kart">Kart Racing</span>
+                        </div>
+                        <div class="game-info">
+                            <div class="game-meta-row">
+                                <span class="platform-tag ps4-tag">PS4</span>
+                                <span class="players-tag"><i class="fa-solid fa-users"></i> 1-4 Players</span>
+                            </div>
+                            <h4 class="game-title">Crash Team Racing</h4>
+                            <span class="game-subtag">Multiplayer Racing</span>
+                            <p class="game-summary">Rev up the engines! Authentic characters, tracks, battle arenas, and frantic 4-way split-screen arcade racing on PS4.</p>
+                            <button class="btn btn-sm btn-outline select-game-btn" data-game="Crash Team Racing (PS4)" data-zone="PS4 Pro Booth (₹99/hr)">
+                                <i class="fa-solid fa-gamepad"></i> Select for Booking
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- PS4 Game 7: Minecraft -->
+                    <div class="game-card" data-category="ps4">
+                        <div class="game-thumb">
+                            <img src="https://images.openai.com/static-rsc-4/AMlLdrjHY9JiF2ITsRy9s5WnrYUnl56XBdqhGiJK1bTU7FC-H9kNb5Qx1ECsKG3lqdvq8U62UCW5BVymOdp6puQuWXN2mF4UVI7jAxumTQs5VmOTZ6vgoUtNPAgOB5ww2Np6Ps8ZDDxyqBVxQhWr9NqATWTcsfuicuhvgjoBpOI?purpose=inline" alt="Minecraft on PS4" loading="lazy">
+                            <span class="game-badge sandbox">Creative Co-Op</span>
+                        </div>
+                        <div class="game-info">
+                            <div class="game-meta-row">
+                                <span class="platform-tag ps4-tag">PS4</span>
+                                <span class="players-tag"><i class="fa-solid fa-users"></i> 1-4 Players</span>
+                            </div>
+                            <h4 class="game-title">Minecraft</h4>
+                            <span class="game-subtag">Sandbox & Adventure</span>
+                            <p class="game-summary">Build anything you can imagine in Creative mode, or venture through perilous Nether expeditions in 4-player split-screen Survival.</p>
+                            <button class="btn btn-sm btn-outline select-game-btn" data-game="Minecraft (PS4)" data-zone="PS4 Pro Booth (₹99/hr)">
+                                <i class="fa-solid fa-gamepad"></i> Select for Booking
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- PS4 Game 8: Red Dead Redemption 2 -->
+                    <div class="game-card" data-category="ps4">
+                        <div class="game-thumb">
+                            <img src="https://images.openai.com/static-rsc-4/krRGt7fk0rJcnQe40vMZmlXMWyl11iiHRgfABmaum-fOzxsyeuCJPragoG6fbHbDQk26mTobvCJ3L74bGIlMcWhEDdnfvVA0eiD52dSymoPWr6v0JWFla9rv0qKqZv_jquB0hraIA-ZPmMHhZ0FIoJJqoXkiryO_RCxfbW4uSrQ?purpose=inline" alt="Red Dead Redemption 2 on PS4" loading="lazy">
+                            <span class="game-badge masterpiece">Masterpiece</span>
+                        </div>
+                        <div class="game-info">
+                            <div class="game-meta-row">
+                                <span class="platform-tag ps4-tag">PS4</span>
+                                <span class="players-tag"><i class="fa-solid fa-user"></i> Epic Solo Journey</span>
+                            </div>
+                            <h4 class="game-title">Red Dead Redemption 2</h4>
+                            <span class="game-subtag">Western Epic Adventure</span>
+                            <p class="game-summary">Winner of over 175 Game of the Year awards. Live Arthur Morgan's unforgettable outlaw story across a living, breathing frontier world.</p>
+                            <button class="btn btn-sm btn-outline select-game-btn" data-game="Red Dead Redemption 2 (PS4)" data-zone="PS4 Pro Booth (₹99/hr)">
+                                <i class="fa-solid fa-gamepad"></i> Select for Booking
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Indoor & Board Games Section -->
+            <div class="games-group" data-group="indoor">
+                <div class="group-header">
+                    <div class="group-title-wrap">
+                        <span class="group-chip indoor-chip"><i class="fa-solid fa-chess"></i> Indoor Lounge</span>
+                        <h3>Indoor Tabletop & Board Games Collection</h3>
+                    </div>
+                    <span class="group-note">All 11 Games Available for Unlimited Squad Hangouts at ₹79/person</span>
+                </div>
+
+                <!-- Featured Visual Cards for Carrom, Chess, UNO -->
+                <div class="indoor-featured-grid">
+                    <div class="indoor-feature-card">
+                        <img src="https://images.openai.com/static-rsc-4/RU9qwn3qcV9UuxnvDpFCTiY4YsB-vX70edxZ9Tve9purGyAfJ-_h1HtXv0k1hgnEmUNGwk7qXA_dKE-cDwzjzsfiKOMAVHCy2F9oT7msiXHnXuSP-5cZnWh87uELa2i1y11mcZbrNVdj2UiG2QqsgLx4I4xNQorP0lwJRp3EuY8?purpose=inline" alt="Carrom Board Game" loading="lazy">
+                        <div class="indoor-feature-body">
+                            <div class="indoor-badge-row">
+                                <span class="inventory-tag">1 Full Board Available</span>
+                                <span class="players-tag"><i class="fa-solid fa-users"></i> 2-4 Players</span>
+                            </div>
+                            <h4>Carrom Board Setup</h4>
+                            <p>High-gloss champion surface, smooth striker, carrom men, and boric powder. Perfect for competitive singles and doubles showdowns.</p>
+                            <button class="btn btn-sm btn-outline select-game-btn" data-game="Carrom Board" data-zone="Indoor Games & Tabletop Lounge (₹79/person)">Select Carrom</button>
+                        </div>
+                    </div>
+
+                    <div class="indoor-feature-card">
+                        <img src="https://images.openai.com/static-rsc-4/5mbaDRt8sFuDczYmT-I16FowZ5qXgA99gjSfggdcHsy_V8fZGYWjinMZt-MeJeIHBb3-xcekcNNdt9i_3ueKex1XyUMRslTj7tVF9SRQEVvffWXVXKPJsmEYaZCE9TVPGrrkYMTxFJkQE0mkDp4ZiRYQF1BTxCT8J96eYoR-yg0?purpose=inline" alt="Traditional Staunton Chess Set" loading="lazy">
+                        <div class="indoor-feature-body">
+                            <div class="indoor-badge-row">
+                                <span class="inventory-tag">2 Premium Sets</span>
+                                <span class="players-tag"><i class="fa-solid fa-users"></i> 2 Players</span>
+                            </div>
+                            <h4>Traditional Staunton Wood Chess</h4>
+                            <p>Handcrafted wooden Staunton chess pieces with weighted bases and folding tournament wooden boards. For tactical minds and grandmaster duels.</p>
+                            <button class="btn btn-sm btn-outline select-game-btn" data-game="Staunton Chess" data-zone="Indoor Games & Tabletop Lounge (₹79/person)">Select Chess</button>
+                        </div>
+                    </div>
+
+                    <div class="indoor-feature-card">
+                        <img src="https://images.openai.com/static-rsc-4/OKhGu1hYkmTRi7FpvWAJdvgmMv13DZx4uE4kCKTjiSncaQqlVXL8xWkba0oQcIAPX4FQNFeekjbwNPIUBA_74R6f57gdqn4hq0JXfjBx6SILiWnhNs1DXOPnYvT-_ww99nzNjeA5nDx_AYhx4S7TXRp95yCKMFjBrerj7H9C5D8?purpose=inline" alt="UNO Classic Card Game" loading="lazy">
+                        <div class="indoor-feature-body">
+                            <div class="indoor-badge-row">
+                                <span class="inventory-tag">2 Decks in Lounge</span>
+                                <span class="players-tag"><i class="fa-solid fa-users"></i> 2-10 Players</span>
+                            </div>
+                            <h4>UNO Classic & Flip</h4>
+                            <p>The party game that tests friendships! Draw 4 cards, reverse turns, and race to shout UNO. Unstoppable laughter for large squad tables.</p>
+                            <button class="btn btn-sm btn-outline select-game-btn" data-game="UNO Card Game" data-zone="Indoor Games & Tabletop Lounge (₹79/person)">Select UNO</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Complete Equipment Inventory Table -->
+                <div class="indoor-inventory-box">
+                    <div class="inventory-box-header">
+                        <div class="inv-head-text">
+                            <i class="fa-solid fa-boxes-stacked"></i>
+                            <h4>Complete Indoor Games Inventory & Quantities</h4>
+                        </div>
+                        <span class="inv-sub">All items sanitised and verified daily</span>
+                    </div>
+
+                    <div class="table-responsive">
+                        <table class="inventory-table">
+                            <thead>
+                                <tr>
+                                    <th>Game Name</th>
+                                    <th>Available Quantity</th>
+                                    <th>Type & Style</th>
+                                    <th>Ideal Players</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong><i class="fa-solid fa-bullseye text-cyan"></i> Carrom board</strong></td>
+                                    <td><span class="qty-pill">1 Set</span></td>
+                                    <td>Tournament Surface & Striker</td>
+                                    <td>2 - 4 Players</td>
+                                    <td><button class="btn btn-xs btn-outline select-game-btn" data-game="Carrom Board" data-zone="Indoor Games & Tabletop Lounge (₹79/person)">Select</button></td>
+                                </tr>
+                                <tr>
+                                    <td><strong><i class="fa-solid fa-chess text-cyan"></i> Chess</strong></td>
+                                    <td><span class="qty-pill">2 Sets</span></td>
+                                    <td>Staunton Handcrafted Wood Sets</td>
+                                    <td>2 Players</td>
+                                    <td><button class="btn btn-xs btn-outline select-game-btn" data-game="Chess (Staunton)" data-zone="Indoor Games & Tabletop Lounge (₹79/person)">Select</button></td>
+                                </tr>
+                                <tr>
+                                    <td><strong><i class="fa-solid fa-clone text-cyan"></i> UNO</strong></td>
+                                    <td><span class="qty-pill">2 Decks</span></td>
+                                    <td>Classic & Wild Cards</td>
+                                    <td>2 - 10 Players</td>
+                                    <td><button class="btn btn-xs btn-outline select-game-btn" data-game="UNO" data-zone="Indoor Games & Tabletop Lounge (₹79/person)">Select</button></td>
+                                </tr>
+                                <tr>
+                                    <td><strong><i class="fa-solid fa-cubes text-cyan"></i> Jenga</strong></td>
+                                    <td><span class="qty-pill">1 Tower</span></td>
+                                    <td>Hardwood Precision Stacking Tower</td>
+                                    <td>2 - 6 Players</td>
+                                    <td><button class="btn btn-xs btn-outline select-game-btn" data-game="Jenga" data-zone="Indoor Games & Tabletop Lounge (₹79/person)">Select</button></td>
+                                </tr>
+                                <tr>
+                                    <td><strong><i class="fa-solid fa-dice-six text-cyan"></i> Ludo</strong></td>
+                                    <td><span class="qty-pill">2 Boards</span></td>
+                                    <td>Double-sided Roll & Race Boards</td>
+                                    <td>2 - 4 Players</td>
+                                    <td><button class="btn btn-xs btn-outline select-game-btn" data-game="Ludo" data-zone="Indoor Games & Tabletop Lounge (₹79/person)">Select</button></td>
+                                </tr>
+                                <tr>
+                                    <td><strong><i class="fa-solid fa-diamond text-cyan"></i> Playing cards</strong></td>
+                                    <td><span class="qty-pill">3 Decks</span></td>
+                                    <td>Plastic-coated Casino Grade Decks</td>
+                                    <td>2 - 8 Players</td>
+                                    <td><button class="btn btn-xs btn-outline select-game-btn" data-game="Playing Cards" data-zone="Indoor Games & Tabletop Lounge (₹79/person)">Select</button></td>
+                                </tr>
+                                <tr>
+                                    <td><strong><i class="fa-solid fa-city text-cyan"></i> Monopoly</strong></td>
+                                    <td><span class="qty-pill">1 Set</span></td>
+                                    <td>Classic Real Estate Empire Board</td>
+                                    <td>2 - 6 Players</td>
+                                    <td><button class="btn btn-xs btn-outline select-game-btn" data-game="Monopoly" data-zone="Indoor Games & Tabletop Lounge (₹79/person)">Select</button></td>
+                                </tr>
+                                <tr>
+                                    <td><strong><i class="fa-solid fa-arrow-down-1-9 text-cyan"></i> Sequence</strong></td>
+                                    <td><span class="qty-pill">1 Set</span></td>
+                                    <td>Strategy Board & Card Combination</td>
+                                    <td>2 - 12 Players</td>
+                                    <td><button class="btn btn-xs btn-outline select-game-btn" data-game="Sequence" data-zone="Indoor Games & Tabletop Lounge (₹79/person)">Select</button></td>
+                                </tr>
+                                <tr>
+                                    <td><strong><i class="fa-solid fa-circle-dot text-cyan"></i> Connect 4</strong></td>
+                                    <td><span class="qty-pill">1 Set</span></td>
+                                    <td>Vertical Drop 4-in-a-Row Grid</td>
+                                    <td>2 Players</td>
+                                    <td><button class="btn btn-xs btn-outline select-game-btn" data-game="Connect 4" data-zone="Indoor Games & Tabletop Lounge (₹79/person)">Select</button></td>
+                                </tr>
+                                <tr>
+                                    <td><strong><i class="fa-solid fa-spell-check text-cyan"></i> Scrabble</strong></td>
+                                    <td><span class="qty-pill">1 Set</span></td>
+                                    <td>Crossword Vocabulary Board with Tiles</td>
+                                    <td>2 - 4 Players</td>
+                                    <td><button class="btn btn-xs btn-outline select-game-btn" data-game="Scrabble" data-zone="Indoor Games & Tabletop Lounge (₹79/person)">Select</button></td>
+                                </tr>
+                                <tr>
+                                    <td><strong><i class="fa-solid fa-gamepad text-cyan"></i> Mini tabletop games</strong></td>
+                                    <td><span class="qty-pill">2 Sets</span></td>
+                                    <td>Speed & Reflex Party Action Sets</td>
+                                    <td>2 - 4 Players</td>
+                                    <td><button class="btn btn-xs btn-outline select-game-btn" data-game="Mini Tabletop Games" data-zone="Indoor Games & Tabletop Lounge (₹79/person)">Select</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RATES & SQUAD PASSES -->
+    <section class="section-padding pricing-section" id="pricing">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="section-tag">AFFORDABLE YOUTH PRICING</div>
+                <h2 class="section-title">Hourly Rates & Combo Passes</h2>
+                <p class="section-subtitle">Pocket-friendly rates designed for students, regular gamers, and squad meetups. No hidden fees.</p>
+            </div>
+
+            <!-- Rate Tabs -->
+            <div class="tabs-nav" id="ratesTab">
+                <button class="tab-btn active" data-tab="hourly">Hourly Gaming</button>
+                <button class="tab-btn" data-tab="combos">Squad & Food Combos</button>
+                <button class="tab-btn" data-tab="memberships">Loyalty & Passes</button>
+            </div>
+
+            <!-- Tab Content: Hourly Rates -->
+            <div class="tab-pane active" id="hourly">
+                <div class="pricing-grid">
+                    <div class="price-card popular">
+                        <div class="popular-badge">TWO STATIONS AVAILABLE</div>
+                        <div class="price-header">
+                            <span class="price-type">PS5 VIP Station</span>
+                            <div class="price-amount">₹149<span> / hr</span></div>
+                            <p class="price-sub">Up to 2 controllers included &bull; 4K 120Hz</p>
+                        </div>
+                        <ul class="price-features">
+                            <li><i class="fa-solid fa-check"></i> EA Sports FC 26, MK1, Tekken 8</li>
+                            <li><i class="fa-solid fa-check"></i> WWE 2K25, Gran Turismo 7, Overcooked</li>
+                            <li><i class="fa-solid fa-check"></i> DualSense Wireless Pads with Haptics</li>
+                            <li><i class="fa-solid fa-check"></i> Extra controller: ₹40/hr</li>
+                        </ul>
+                        <a href="#booking" class="btn btn-primary btn-block select-plan-btn" data-plan="PS5 Station 1 (₹149/hr)">Book PS5</a>
+                    </div>
+
+                    <div class="price-card popular">
+                        <div class="popular-badge">MOST POPULAR</div>
+                        <div class="price-header">
+                            <span class="price-type">8-Ball Pool Table</span>
+                            <div class="price-amount">₹199<span> / hr</span></div>
+                            <p class="price-sub">Full table booking for up to 4</p>
+                        </div>
+                        <ul class="price-features">
+                            <li><i class="fa-solid fa-check"></i> Tournament Quality English Slate</li>
+                            <li><i class="fa-solid fa-check"></i> Balanced Ash Cues & Chalk</li>
+                            <li><i class="fa-solid fa-check"></i> Aramith Tournament Balls</li>
+                            <li><i class="fa-solid fa-check"></i> Dedicated Spectator Seating</li>
+                        </ul>
+                        <a href="#booking" class="btn btn-primary btn-block select-plan-btn" data-plan="8-Ball Pool Table (₹199/hr)">Select Plan</a>
+                    </div>
+
+                    <div class="price-card">
+                        <div class="price-header">
+                            <span class="price-type">PS4 Console Booth</span>
+                            <div class="price-amount">₹99<span> / hr</span></div>
+                            <p class="price-sub">Budget squad fun</p>
+                        </div>
+                        <ul class="price-features">
+                            <li><i class="fa-solid fa-check"></i> GTA V, FIFA 23, Red Dead 2</li>
+                            <li><i class="fa-solid fa-check"></i> MK11, WWE 2K24, Tekken 7, Minecraft</li>
+                            <li><i class="fa-solid fa-check"></i> DualShock 4 Wireless Controllers</li>
+                            <li><i class="fa-solid fa-check"></i> Great for Co-Op & Split-Screen</li>
+                        </ul>
+                        <a href="#booking" class="btn btn-outline btn-block select-plan-btn" data-plan="PS4 Pro Booth (₹99/hr)">Select Plan</a>
+                    </div>
+
+                    <div class="price-card">
+                        <div class="price-header">
+                            <span class="price-type">Indoor & Board Pass</span>
+                            <div class="price-amount">₹79<span> / person</span></div>
+                            <p class="price-sub">Unlimited play time for 2 hours</p>
+                        </div>
+                        <ul class="price-features">
+                            <li><i class="fa-solid fa-check"></i> Carrom Board & Staunton Chess</li>
+                            <li><i class="fa-solid fa-check"></i> UNO, Jenga, Ludo, Monopoly & Cards</li>
+                            <li><i class="fa-solid fa-check"></i> Sequence, Connect 4, Scrabble</li>
+                            <li><i class="fa-solid fa-check"></i> Free High-Speed 500 Mbps Wi-Fi</li>
+                        </ul>
+                        <a href="#booking" class="btn btn-outline btn-block select-plan-btn" data-plan="Indoor Games & Tabletop Lounge (₹79/person)">Select Plan</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab Content: Combos -->
+            <div class="tab-pane" id="combos">
+                <div class="pricing-grid">
+                    <div class="price-card">
+                        <div class="price-header">
+                            <span class="price-type">Solo Duel Combo</span>
+                            <div class="price-amount">₹269</div>
+                            <p class="price-sub">1-2 Players &bull; Save 20%</p>
+                        </div>
+                        <ul class="price-features">
+                            <li><i class="fa-solid fa-check"></i> 1 Hour PS5 Gaming (FC 26 / Tekken 8)</li>
+                            <li><i class="fa-solid fa-check"></i> 1 Peri-Peri Cheesy Fries</li>
+                            <li><i class="fa-solid fa-check"></i> 1 Chilled Hazelnut Cold Coffee</li>
+                        </ul>
+                        <a href="#booking" class="btn btn-outline btn-block select-plan-btn" data-plan="Solo Duel Combo (₹269)">Book Combo</a>
+                    </div>
+
+                    <div class="price-card popular">
+                        <div class="popular-badge">BEST VALUE FOR SQUAD</div>
+                        <div class="price-header">
+                            <span class="price-type">Squad Night Owl</span>
+                            <div class="price-amount">₹699</div>
+                            <p class="price-sub">3-4 Players &bull; Full Experience</p>
+                        </div>
+                        <ul class="price-features">
+                            <li><i class="fa-solid fa-check"></i> 2 Hours PS5 OR 2 Hours Pool Table</li>
+                            <li><i class="fa-solid fa-check"></i> 1 Loaded Mexican Nacho Platter</li>
+                            <li><i class="fa-solid fa-check"></i> 2 ZROKK Smash Burgers</li>
+                            <li><i class="fa-solid fa-check"></i> 2 Thick Shakes or Coolers</li>
+                        </ul>
+                        <a href="#booking" class="btn btn-primary btn-block select-plan-btn" data-plan="Squad Night Owl Combo (₹699)">Book Combo</a>
+                    </div>
+
+                    <div class="price-card">
+                        <div class="price-header">
+                            <span class="price-type">Pool & Chill Pack</span>
+                            <div class="price-amount">₹449</div>
+                            <p class="price-sub">Ideal for 2-4 Friends</p>
+                        </div>
+                        <ul class="price-features">
+                            <li><i class="fa-solid fa-check"></i> 2 Hours 8-Ball Pool Table</li>
+                            <li><i class="fa-solid fa-check"></i> 1 Crispy Garlic Bread with Dip</li>
+                            <li><i class="fa-solid fa-check"></i> 2 Iced Mojitos / Blue Lagoons</li>
+                        </ul>
+                        <a href="#booking" class="btn btn-outline btn-block select-plan-btn" data-plan="Pool & Chill Pack (₹449)">Book Combo</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab Content: Memberships -->
+            <div class="tab-pane" id="memberships">
+                <div class="pricing-grid">
+                    <div class="price-card">
+                        <div class="price-header">
+                            <span class="price-type">Student Gamer Pass</span>
+                            <div class="price-amount">₹1,199<span> / mo</span></div>
+                            <p class="price-sub">Valid with Student ID</p>
+                        </div>
+                        <ul class="price-features">
+                            <li><i class="fa-solid fa-check"></i> 10 Hours of PS5 / PS4 Gaming</li>
+                            <li><i class="fa-solid fa-check"></i> Free Board Game Access Anytime</li>
+                            <li><i class="fa-solid fa-check"></i> 15% OFF on all Café Orders</li>
+                            <li><i class="fa-solid fa-check"></i> Free Entry into Weekly Tournaments</li>
+                        </ul>
+                        <a href="#booking" class="btn btn-outline btn-block select-plan-btn" data-plan="Student Gamer Pass (₹1199)">Claim Pass</a>
+                    </div>
+
+                    <div class="price-card popular">
+                        <div class="popular-badge">PRO LEVEL</div>
+                        <div class="price-header">
+                            <span class="price-type">ZROKK Elite Club</span>
+                            <div class="price-amount">₹2,499<span> / mo</span></div>
+                            <p class="price-sub">The Ultimate VIP Membership</p>
+                        </div>
+                        <ul class="price-features">
+                            <li><i class="fa-solid fa-check"></i> 25 Hours of PS5 or Pool Table</li>
+                            <li><i class="fa-solid fa-check"></i> Priority Slot Reservation</li>
+                            <li><i class="fa-solid fa-check"></i> 20% Flat OFF Entire Café Menu</li>
+                            <li><i class="fa-solid fa-check"></i> Free ZROKK Custom Merch & Cap</li>
+                        </ul>
+                        <a href="#booking" class="btn btn-primary btn-block select-plan-btn" data-plan="ZROKK Elite Club (₹2499)">Join Elite</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CAFÉ & LOUNGE FOOD MENU -->
+    <section class="section-padding menu-section" id="menu">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="section-tag">FUEL FOR GAMERS</div>
+                <h2 class="section-title">The ZROKK Café Menu</h2>
+                <p class="section-subtitle">Munch while you game! Gourmet smash burgers, loaded fries, sizzling finger foods, thick shakes, and artisan brews.</p>
+            </div>
+
+            <!-- Menu Category Filter -->
+            <div class="menu-categories" id="menuFilters">
+                <button class="menu-filter-btn active" data-filter="all">All Items</button>
+                <button class="menu-filter-btn" data-filter="munchies">Quick Munchies</button>
+                <button class="menu-filter-btn" data-filter="burgers">Burgers & Wraps</button>
+                <button class="menu-filter-btn" data-filter="pizza">Pizzas & Pastas</button>
+                <button class="menu-filter-btn" data-filter="shakes">Shakes & Coolers</button>
+                <button class="menu-filter-btn" data-filter="coffee">Artisan Coffee</button>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="menu-grid" id="menuContainer">
+                <!-- Item 1 -->
+                <div class="menu-card" data-category="munchies">
+                    <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=500&q=80" alt="Peri Peri Fries" class="menu-img">
+                    <div class="menu-card-body">
+                        <div class="menu-card-head">
+                            <h4 class="menu-item-title"><span class="diet-badge veg"></span> Peri-Peri Cheesy Fries</h4>
+                            <span class="menu-price">₹129</span>
+                        </div>
+                        <p class="menu-desc">Golden crisp fries dusted with spicy peri-peri seasoning and drenched in melted warm cheddar sauce.</p>
+                        <div class="menu-card-foot">
+                            <span class="prep-time"><i class="fa-regular fa-clock"></i> 8 mins</span>
+                            <button class="btn-add-food" data-name="Peri-Peri Cheesy Fries" data-price="129">+ Add to Order</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="menu-card" data-category="munchies">
+                    <img src="https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?auto=format&fit=crop&w=500&q=80" alt="Loaded Nachos" class="menu-img">
+                    <div class="menu-card-body">
+                        <div class="menu-card-head">
+                            <h4 class="menu-item-title"><span class="diet-badge veg"></span> Loaded ZROKK Nachos</h4>
+                            <span class="menu-price">₹169</span>
+                        </div>
+                        <p class="menu-desc">Tortilla chips piled high with jalapeños, salsa mexicana, sweet corn, sour cream, and liquid cheese.</p>
+                        <div class="menu-card-foot">
+                            <span class="prep-time"><i class="fa-regular fa-clock"></i> 10 mins</span>
+                            <button class="btn-add-food" data-name="Loaded ZROKK Nachos" data-price="169">+ Add to Order</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="menu-card" data-category="burgers">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=80" alt="ZROKK Monster Smash Burger" class="menu-img">
+                    <div class="menu-card-body">
+                        <div class="menu-card-head">
+                            <h4 class="menu-item-title"><span class="diet-badge non-veg"></span> ZROKK Monster Smash Burger</h4>
+                            <span class="menu-price">₹199</span>
+                        </div>
+                        <p class="menu-desc">Double crispy patty, caramelized onions, smoked chipotle mayo, melted cheese slice, toasted brioche bun.</p>
+                        <div class="menu-card-foot">
+                            <span class="prep-time"><i class="fa-regular fa-clock"></i> 12 mins</span>
+                            <button class="btn-add-food" data-name="ZROKK Monster Smash Burger" data-price="199">+ Add to Order</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="menu-card" data-category="burgers">
+                    <img src="https://images.unsplash.com/photo-1520072959219-c595dc870360?auto=format&fit=crop&w=500&q=80" alt="Paneer Crunch Burger" class="menu-img">
+                    <div class="menu-card-body">
+                        <div class="menu-card-head">
+                            <h4 class="menu-item-title"><span class="diet-badge veg"></span> Fiery Paneer Crunch Burger</h4>
+                            <span class="menu-price">₹179</span>
+                        </div>
+                        <p class="menu-desc">Herb-crusted cottage cheese block marinated in tandoori spices, crunchy lettuce, and mint garlic spread.</p>
+                        <div class="menu-card-foot">
+                            <span class="prep-time"><i class="fa-regular fa-clock"></i> 10 mins</span>
+                            <button class="btn-add-food" data-name="Fiery Paneer Crunch Burger" data-price="179">+ Add to Order</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="menu-card" data-category="pizza">
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=500&q=80" alt="Four Cheese Pizza" class="menu-img">
+                    <div class="menu-card-body">
+                        <div class="menu-card-head">
+                            <h4 class="menu-item-title"><span class="diet-badge veg"></span> Quad-Cheese Gamer Pizza (10")</h4>
+                            <span class="menu-price">₹279</span>
+                        </div>
+                        <p class="menu-desc">Mozzarella, cheddar, gouda, and parmesan cheese blend on thin hand-stretched crust with basil oil.</p>
+                        <div class="menu-card-foot">
+                            <span class="prep-time"><i class="fa-regular fa-clock"></i> 15 mins</span>
+                            <button class="btn-add-food" data-name="Quad-Cheese Gamer Pizza" data-price="279">+ Add to Order</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 6 -->
+                <div class="menu-card" data-category="shakes">
+                    <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=500&q=80" alt="Belgian Chocolate Shake" class="menu-img">
+                    <div class="menu-card-body">
+                        <div class="menu-card-head">
+                            <h4 class="menu-item-title"><span class="diet-badge veg"></span> Belgian Dark Choco Fudge Shake</h4>
+                            <span class="menu-price">₹159</span>
+                        </div>
+                        <p class="menu-desc">Rich Belgian cocoa, creamy vanilla gelato, fudge drizzle, whipped cream, and chocolate wafer.</p>
+                        <div class="menu-card-foot">
+                            <span class="prep-time"><i class="fa-regular fa-clock"></i> 5 mins</span>
+                            <button class="btn-add-food" data-name="Belgian Dark Choco Shake" data-price="159">+ Add to Order</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 7 -->
+                <div class="menu-card" data-category="shakes">
+                    <img src="https://images.unsplash.com/photo-1536935338788-846bb9981813?auto=format&fit=crop&w=500&q=80" alt="Blue Curacao Mocktail" class="menu-img">
+                    <div class="menu-card-body">
+                        <div class="menu-card-head">
+                            <h4 class="menu-item-title"><span class="diet-badge veg"></span> Electric Blue Lagoon Cooler</h4>
+                            <span class="menu-price">₹129</span>
+                        </div>
+                        <p class="menu-desc">Vibrant blue curacao, freshly squeezed key lime, crushed mint sprigs, and bubbling sparkling soda.</p>
+                        <div class="menu-card-foot">
+                            <span class="prep-time"><i class="fa-regular fa-clock"></i> 4 mins</span>
+                            <button class="btn-add-food" data-name="Electric Blue Lagoon" data-price="129">+ Add to Order</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 8 -->
+                <div class="menu-card" data-category="coffee">
+                    <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=500&q=80" alt="Hazelnut Cold Coffee" class="menu-img">
+                    <div class="menu-card-body">
+                        <div class="menu-card-head">
+                            <h4 class="menu-item-title"><span class="diet-badge veg"></span> Signature Hazelnut Cold Coffee</h4>
+                            <span class="menu-price">₹139</span>
+                        </div>
+                        <p class="menu-desc">Slow-extracted roasted Arabica espresso blended with cold creamy milk and rich hazelnut syrup.</p>
+                        <div class="menu-card-foot">
+                            <span class="prep-time"><i class="fa-regular fa-clock"></i> 5 mins</span>
+                            <button class="btn-add-food" data-name="Hazelnut Cold Coffee" data-price="139">+ Add to Order</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE SLOT & TABLE BOOKING SYSTEM -->
+    <section class="section-padding booking-section" id="booking">
+        <div class="container">
+            <div class="booking-wrapper">
+                <div class="booking-intro">
+                    <div class="section-tag">INSTANT RESERVATION</div>
+                    <h2 class="section-title">Book Your Game Slot or Lounge Table</h2>
+                    <p class="section-subtitle">Avoid the rush! Reserve Station 1 or Station 2 (PS5), the PS4 booth, the 8-ball pool table, or tabletop hangout in under 60 seconds.</p>
+                    
+                    <div class="booking-perks">
+                        <div class="perk-item">
+                            <i class="fa-solid fa-clock-rotate-left"></i>
+                            <div>
+                                <strong>Zero Waiting Time</strong>
+                                <p>Your station is booted up and your game loaded the moment you arrive.</p>
+                            </div>
+                        </div>
+                        <div class="perk-item">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <div>
+                                <strong>Sanitized Controllers & Cues</strong>
+                                <p>Clean gear, tournament cloth, and freshly wiped DualSense controllers.</p>
+                            </div>
+                        </div>
+                        <div class="perk-item">
+                            <i class="fa-solid fa-bell-concierge"></i>
+                            <div>
+                                <strong>Table-Side Food & Drink Service</strong>
+                                <p>Fresh bites and thick shakes served directly to your booth or pool table.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="booking-contact-direct">
+                        <span>Need instant squad booking or birthday party?</span>
+                        <a href="https://wa.me/917014219703?text=Hey%20ZROKK!%20I%20want%20to%20book%20a%20party%20slot" target="_blank" class="direct-wa-link">
+                            <i class="fa-brands fa-whatsapp"></i> WhatsApp us directly (+91 7014219703)
+                        </a>
+                    </div>
+                </div>
+
+                <div class="booking-form-card">
+                    <form id="slotBookingForm" class="booking-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="bookZone"><i class="fa-solid fa-gamepad"></i> Select Station / Zone</label>
+                                <select id="bookZone" required>
+                                    <option value="" disabled selected>Choose station or zone...</option>
+                                    <option value="PS5 Station 1 (₹149/hr)" data-rate="149">PS5 Station 1 (₹149/hr)</option>
+                                    <option value="PS5 Station 2 (₹149/hr)" data-rate="149">PS5 Station 2 (₹149/hr)</option>
+                                    <option value="PS4 Pro Booth (₹99/hr)" data-rate="99">PS4 Pro Booth (₹99/hr)</option>
+                                    <option value="8-Ball Pool Table (₹199/hr)" data-rate="199">8-Ball Pool Table (₹199/hr)</option>
+                                    <option value="Indoor Games & Tabletop Lounge (₹79/person)" data-rate="79">Indoor Games & Tabletop Lounge (₹79/person)</option>
+                                    <option value="Solo Duel Combo (₹269)" data-rate="269">Solo Duel Combo (₹269)</option>
+                                    <option value="Squad Night Owl Combo (₹699)" data-rate="699">Squad Night Owl Combo (₹699)</option>
+                                    <option value="Pool & Chill Pack (₹449)" data-rate="449">Pool & Chill Pack (₹449)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="bookPlayers"><i class="fa-solid fa-users"></i> Number of Players</label>
+                                <select id="bookPlayers">
+                                    <option value="1">1 Player</option>
+                                    <option value="2" selected>2 Players</option>
+                                    <option value="3">3 Players</option>
+                                    <option value="4">4 Players</option>
+                                    <option value="5+">5+ Squad Group</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="bookDate"><i class="fa-regular fa-calendar"></i> Date</label>
+                                <input type="date" id="bookDate" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="bookTime"><i class="fa-regular fa-clock"></i> Time Slot</label>
+                                <select id="bookTime" required>
+                                    <option value="" disabled selected>Pick a slot...</option>
+                                    <option value="11:00 AM - 12:00 PM">11:00 AM - 12:00 PM</option>
+                                    <option value="12:00 PM - 01:00 PM">12:00 PM - 01:00 PM</option>
+                                    <option value="01:00 PM - 02:00 PM">01:00 PM - 02:00 PM</option>
+                                    <option value="02:00 PM - 03:00 PM">02:00 PM - 03:00 PM</option>
+                                    <option value="03:00 PM - 04:00 PM">03:00 PM - 04:00 PM</option>
+                                    <option value="04:00 PM - 05:00 PM">04:00 PM - 05:00 PM</option>
+                                    <option value="05:00 PM - 06:00 PM">05:00 PM - 06:00 PM</option>
+                                    <option value="06:00 PM - 07:00 PM">06:00 PM - 07:00 PM</option>
+                                    <option value="07:00 PM - 08:00 PM">07:00 PM - 08:00 PM</option>
+                                    <option value="08:00 PM - 09:00 PM">08:00 PM - 09:00 PM</option>
+                                    <option value="09:00 PM - 10:00 PM">09:00 PM - 10:00 PM</option>
+                                    <option value="10:00 PM - 11:00 PM">10:00 PM - 11:00 PM</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="bookDuration"><i class="fa-solid fa-hourglass-half"></i> Duration</label>
+                                <select id="bookDuration">
+                                    <option value="1" selected>1 Hour</option>
+                                    <option value="2">2 Hours (Popular)</option>
+                                    <option value="3">3 Hours (Squad Special)</option>
+                                    <option value="4">4+ Hours Marathon</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="bookGameTitle"><i class="fa-solid fa-compact-disc"></i> Selected Game Title</label>
+                                <input type="text" id="bookGameTitle" placeholder="e.g. EA Sports FC 26, MK1, Carrom...">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="userName"><i class="fa-regular fa-user"></i> Your Name</label>
+                                <input type="text" id="userName" placeholder="Enter your full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="userPhone"><i class="fa-brands fa-whatsapp"></i> WhatsApp Number</label>
+                                <input type="tel" id="userPhone" placeholder="10-digit mobile number" required pattern="[0-9]{10}">
+                            </div>
+                        </div>
+
+                        <!-- Live Cost Summary Box -->
+                        <div class="booking-summary-box">
+                            <div class="summary-line">
+                                <span>Estimated Base Amount:</span>
+                                <strong id="summaryEstPrice">₹149</strong>
+                            </div>
+                            <div class="summary-note">
+                                <i class="fa-solid fa-circle-info"></i> Pay at the café counter via Cash, UPI, or Card. Instant confirmation sent via WhatsApp.
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block glow-btn submit-booking-btn">
+                            <i class="fa-brands fa-whatsapp"></i> Confirm & Book via WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TOURNAMENTS & EVENTS -->
+    <section class="section-padding events-section" id="events">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="section-tag">COMPETITIVE & COMMUNITY</div>
+                <h2 class="section-title">Weekly Tournaments & Community Nights</h2>
+                <p class="section-subtitle">Show your skills on our PS5 screens or 8-ball pool table, battle the best local players, win cash prizes, and take home the trophy.</p>
+            </div>
+
+            <div class="events-grid">
+                <div class="event-card">
+                    <div class="event-badge weekend-badge">Every Saturday</div>
+                    <div class="event-icon"><i class="fa-solid fa-futbol"></i></div>
+                    <h3>EA Sports FC 26 Weekend Cup</h3>
+                    <p>1v1 Knockout tournament on our two PS5 4K setups. ₹5,000 prize pool + bragging rights.</p>
+                    <ul class="event-details-list">
+                        <li><i class="fa-regular fa-clock"></i> Saturdays at 5:00 PM</li>
+                        <li><i class="fa-solid fa-ticket"></i> Entry: ₹150 / player</li>
+                        <li><i class="fa-solid fa-trophy"></i> Winner takes ₹3,000 + Trophy</li>
+                    </ul>
+                    <a href="https://wa.me/917014219703?text=Hey%20ZROKK!%20I%20want%20to%20register%20for%20EA%20Sports%20FC%2026%20Weekend%20Cup" target="_blank" class="btn btn-outline btn-sm btn-block">Register for Cup</a>
+                </div>
+
+                <div class="event-card highlight-event">
+                    <div class="event-badge pool-badge">Every Sunday</div>
+                    <div class="event-icon"><i class="fa-solid fa-circle-dot"></i></div>
+                    <h3>8-Ball Pool Masters</h3>
+                    <p>Double elimination singles pool tournament on our tournament slate table.</p>
+                    <ul class="event-details-list">
+                        <li><i class="fa-regular fa-clock"></i> Sundays at 6:00 PM</li>
+                        <li><i class="fa-solid fa-ticket"></i> Entry: ₹200 / player</li>
+                        <li><i class="fa-solid fa-trophy"></i> Winner takes ₹4,000 + Cue Stick</li>
+                    </ul>
+                    <a href="https://wa.me/917014219703?text=Hey%20ZROKK!%20I%20want%20to%20register%20for%208-Ball%20Pool%20Masters" target="_blank" class="btn btn-primary btn-sm btn-block">Register for Pool Masters</a>
+                </div>
+
+                <div class="event-card">
+                    <div class="event-badge chill-badge">Every Friday</div>
+                    <div class="event-icon"><i class="fa-solid fa-dice-d20"></i></div>
+                    <h3>Board Game & Social Mixer</h3>
+                    <p>Chill board game night for squads & solo players. Play Carrom, Chess, UNO, and Sequence.</p>
+                    <ul class="event-details-list">
+                        <li><i class="fa-regular fa-clock"></i> Fridays at 7:00 PM</li>
+                        <li><i class="fa-solid fa-ticket"></i> Free entry with any café order</li>
+                        <li><i class="fa-solid fa-gift"></i> Surprise giveaways every round</li>
+                    </ul>
+                    <a href="https://wa.me/917014219703?text=Hey%20ZROKK!%20I%20want%20to%20join%20the%20Friday%20Board%20Game%20Mixer" target="_blank" class="btn btn-outline btn-sm btn-block">Join Mixer</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AMBIENCE & PHOTO GALLERY -->
+    <section class="section-padding ambience-section" id="ambience">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="section-tag">LOUNGE AESTHETIC</div>
+                <h2 class="section-title">The Vibe at ZROKK</h2>
+                <p class="section-subtitle">Moody neon lighting, ergonomic seating, high-speed Wi-Fi, and a buzzing community of friendly gamers.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item large">
+                    <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1000&q=80" alt="ZROKK Cyberpunk Ambience" loading="lazy">
+                    <div class="gallery-caption">
+                        <span>Cozy Ambient Neon Lounge</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=600&q=80" alt="Gaming Setup" loading="lazy">
+                    <div class="gallery-caption">
+                        <span>PS5 DualSense Stations</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?auto=format&fit=crop&w=600&q=80" alt="Billiards Pool Table" loading="lazy">
+                    <div class="gallery-caption">
+                        <span>8-Ball Pool Table Arena</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=600&q=80" alt="Café and Coffee Vibe" loading="lazy">
+                    <div class="gallery-caption">
+                        <span>Artisan Coffee & Munchies</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1511882150382-421056c89033?auto=format&fit=crop&w=600&q=80" alt="Squad Friends Gaming" loading="lazy">
+                    <div class="gallery-caption">
+                        <span>Squad Hangout & Fun</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS / COMMUNITY LOVE -->
+    <section class="section-padding testimonials-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="section-tag">COMMUNITY VOICES</div>
+                <h2 class="section-title">What Our Gamers Say</h2>
+                <p class="section-subtitle">Real feedback from daily regulars, weekend squads, and tournament champions.</p>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Having two PS5 stations means no endless waiting for EA Sports FC and Tekken! The screens and controllers are in immaculate condition, and the smash burgers hit different."</p>
+                    <div class="reviewer-meta">
+                        <div class="reviewer-avatar">RK</div>
+                        <div>
+                            <strong>Rohit K.</strong>
+                            <span>Weekend FC Regular</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"The pool table is championship quality! We come here every Friday evening after college. Super cozy ambient lighting, great music, and friendly staff. Love ZROKK!"</p>
+                    <div class="reviewer-meta">
+                        <div class="reviewer-avatar">AS</div>
+                        <div>
+                            <strong>Aayush & Squad</strong>
+                            <span>Pool & Lounge Enthusiasts</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Such a welcoming hangout spot. We spent 3 hours playing Carrom and UNO while sipping Blue Lagoons and loaded fries. The indoor games collection is huge and so well kept!"</p>
+                    <div class="reviewer-meta">
+                        <div class="reviewer-avatar">SN</div>
+                        <div>
+                            <strong>Sneha N.</strong>
+                            <span>Board Game Regular</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOCATION, TIMINGS & CONTACT -->
+    <section class="section-padding contact-section" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="section-tag">FIND US</div>
+                    <h2 class="section-title">Visit ZROKK Café & Lounge</h2>
+                    <p class="section-subtitle">Your neighborhood haven to play, eat, chill, and connect. Drop in anytime with your friends or solo.</p>
+
+                    <div class="info-items">
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>ZROKK Café & Lounge &bull; Main Youth Hub &bull; Near City Center</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+                            <div>
+                                <h4>Opening Hours</h4>
+                                <p><strong>Monday - Sunday:</strong> 11:00 AM - 11:00 PM<br><small class="text-muted">(Late night gaming slots available on pre-booking)</small></p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <h4>Call & WhatsApp</h4>
+                                <p><a href="tel:+917014219703">+91 70142 19703</a> &bull; Instant Support</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <h4>Email & Collaborations</h4>
+                                <p><a href="mailto:contact@zrokk.com">contact@zrokk.com</a></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links-bar">
+                        <a href="https://instagram.com/priyan_04" target="_blank" class="social-btn" title="Follow us on Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://wa.me/917014219703" target="_blank" class="social-btn" title="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="https://github.com/Priyan-04" target="_blank" class="social-btn" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://linkedin.com/in/priyanshu-choudhary-6a9231262" target="_blank" class="social-btn" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-map-card">
+                    <div class="map-header">
+                        <span><i class="fa-solid fa-map-pin"></i> ZROKK Campus Lounge</span>
+                        <a href="https://maps.google.com" target="_blank" class="get-directions-btn"><i class="fa-solid fa-diamond-turn-right"></i> Directions</a>
+                    </div>
+                    <div class="map-embed-container">
+                        <div class="interactive-map-visual">
+                            <div class="map-radar"></div>
+                            <div class="map-marker">
+                                <div class="marker-pulse"></div>
+                                <div class="marker-pin"><i class="fa-solid fa-gamepad"></i></div>
+                                <div class="marker-tooltip">ZROKK Café & Lounge</div>
+                            </div>
+                            <div class="map-overlay-card">
+                                <strong>ZROKK Café & Lounge</strong>
+                                <span>Cozy Social Gaming & Hangout</span>
+                                <a href="https://wa.me/917014219703?text=Hey%20ZROKK!%20Sending%20location%20query" target="_blank" class="btn btn-sm btn-primary">
+                                    <i class="fa-brands fa-whatsapp"></i> Get Live Location
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <div class="brand-logo">
+                    <div class="logo-badge"><span class="logo-z">Z</span></div>
+                    <div class="logo-text">
+                        <span class="brand-name">ZROKK</span>
+                        <span class="brand-tag">CAFÉ &bull; LOUNGE</span>
+                    </div>
+                </div>
+                <p class="footer-tagline">Youth-friendly cozy social gaming café / hangout: Play &bull; Eat &bull; Chill &bull; Connect.</p>
+            </div>
+
+            <div class="footer-links-col">
+                <h4>Gaming & Entertainment</h4>
+                <a href="#games">Two PS5 Stations (FC 26, MK1, Tekken 8)</a>
+                <a href="#games">PS4 Booth (GTA V, FIFA 23, Minecraft)</a>
+                <a href="#zones">Championship 8-Ball Pool Table</a>
+                <a href="#games">11+ Tabletop Games (Carrom, Chess, UNO)</a>
+                <a href="#pricing">Rates & Squad Passes</a>
+            </div>
+
+            <div class="footer-links-col">
+                <h4>Hours & Community</h4>
+                <p>Monday - Sunday: 11:00 AM - 11:00 PM</p>
+                <p>Private Booking & Birthday Parties Welcome</p>
+                <p>Wi-Fi: Free for Customers (500 Mbps)</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <p>&copy; 2026 ZROKK Café & Lounge. All rights reserved.</p>
+                <p>Crafted for gamers, foodies & squad hangouts.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Action Button -->
+    <a href="https://wa.me/917014219703?text=Hey%20ZROKK!%20I%20would%20like%20to%20book%20a%20slot%20or%20inquire%20about%20rates" target="_blank" class="floating-wa-btn" title="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span class="floating-wa-tooltip">Book on WhatsApp</span>
+    </a>
+
+    <!-- Toast Notification for Add-to-Order -->
+    <div class="toast-notification" id="toast">
+        <i class="fa-solid fa-circle-check"></i>
+        <span id="toastMessage">Item added to your selection!</span>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
 </body>
 </html>
